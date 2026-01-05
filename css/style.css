@@ -1,0 +1,551 @@
+
+.my-container{
+    width: 90%;
+    margin: auto;
+ 
+}
+body {
+  font-family: "Inter";
+  background-color: #F8FAFC;
+}
+nav{
+    border-bottom: 2px solid #E9ECEF;
+}
+.navbar-custom {
+            background-color: #f8f9fa;
+            padding: 1rem 2rem;
+           
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 55px;
+            height: 55px;
+            background: #7629FC;
+            border-radius: 15px;
+            font-size: 24px;
+        }
+
+        .logo-text h1 {
+            margin: 0;
+            font-size: 1.875rem;
+            font-weight: 800;
+            color: #1a1a1a;
+        }
+
+        .logo-text h1 span {
+            color:  #7629FC;
+        }
+
+        .logo-text p {
+            margin: 0;
+            font-size: .9375rem;
+            font-weight: 500;
+            color: #6c757d;
+        }
+        .btn-add-contact{
+            background: linear-gradient(to right,#7523EF,#5538F8);
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            padding: .9375rem 1.875rem;
+            border-radius: .9375rem;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        }
+        .btn-add-contact:hover{
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        .add{
+            font-weight: 700;
+            font-size: 1.125rem;
+
+        }
+
+        .icon-bell{
+            font-size: 21px;
+            color: #69717e;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .icon-bell:hover{
+            color: #364153;
+        }
+        .icon-gear{
+            font-size: 21px;
+            color: #69717e;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .icon-gear:hover{
+            color: #364153;
+        }
+        .image-nav img{
+           width: 50px;
+              height: 50px;
+                border-radius: 15px;
+
+            
+
+        }
+
+    /*********************************************************** main topic************************************* */
+main{
+    margin-top: 300px;
+    padding-top: 150px;
+}
+.text-card h4{
+font-size: 14px;
+font-weight: 600;
+color: #6A7282;
+line-height: 0.5;
+}
+.text-card h2{
+font-size: 28px;
+font-weight: 800;   
+}
+.card-summary{
+    border: 2px solid #E9ECEF;
+  
+    transition: all 0.3s ease;
+}
+.card-summary:hover{
+    box-shadow: 0 6px 10px -4px rgba(0, 0, 0, 0.25);
+ 
+}
+.icon-card{
+    font-size: 20px;
+    color: white;
+     background:linear-gradient(to top, #1B68FF,#277AFF);
+    padding: 16px 18px;
+    border-radius: 14px;
+    box-shadow:  0 3px 12px -4px #2070FF;
+
+}
+.icon-card2{
+    font-size: 20px;
+    color: white;
+     background:linear-gradient(to top, #FF7700,#FFA900);
+    padding: 16px 18px;
+    border-radius: 14px;
+    box-shadow:  0 5px 12px -4px #FF7700;
+
+}
+.icon-card3{
+    font-size: 20px;
+    color: white;
+     background:linear-gradient(to top, #EC0024,#FA174A);
+    padding: 16px 18px;
+    border-radius: 14px;
+    box-shadow:  0 5px 12px -4px #FA174A;
+
+}
+
+
+.contact-search h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #1A1A1A;
+
+}
+.contact-search p{
+    font-size: 18px;  
+    color: #6A7282; 
+    font-weight: 400; 
+
+}
+
+.input-icon{
+position: relative;
+width: 100%;
+}
+.input-icon i{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #99A1AF;
+    font-size: 20px;
+}
+.input-icon input{
+padding-left: 40px;
+width: 100%;
+padding: 15px;
+border-radius: 15px;
+padding-left: 50px;
+
+}
+.input-icon input::placeholder{
+        color: #99A1AF;
+        font-weight: 400;
+        font-size: 20px;
+        margin: auto;
+}
+.input-icon input:focus{
+    outline: none;
+    border: 1px solid #7629FC;
+    box-shadow: 0 0 0 0.20rem rgba(165, 144, 201, 0.25);
+}
+ .sidebar-card {
+      border-radius: 12px;
+      border: 1px solid #dee2e6;
+ display: flex;
+ background-color: #ffff ;
+ flex-direction: column;
+      min-height: 220px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      overflow: hidden;
+    }
+
+
+.first-half{
+    background-color: #FEF2F2;
+    padding: 20px;
+    border-bottom: 2px solid #F3F4F6;
+}
+.first-half-fav{
+background-color: #FFF8ED;
+padding:20px;
+    border-bottom: 2px solid #F3F4F6;
+}
+.card-text-fav h5{
+font-size: 20px;
+font-weight: 700;
+}
+.text-fav{
+font-size: 16px;
+font-weight: 600;
+color: #99A1AF;
+}
+.sidebar-icon {
+      width: 45px;
+      height: 45px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 18px;
+      margin-right: 10px;
+    }
+    .favorites-bg { 
+        background:linear-gradient(to top,#FF7500,#FFAC00) ;
+     }
+    .emergency-bg {
+         background:linear-gradient(to top,#ED0027,#FA174A) ;
+         }
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #6c757d;
+    }
+    .empty-state i {
+      font-size: 48px;
+      opacity: 0.3;
+      margin-bottom: 15px;
+    }
+    .btn-add-contact {
+      border-radius: 20px;
+      padding: 8px 16px;
+      font-weight: 500;
+    }
+    
+        .icon-full {
+    width: 90px;
+    height: 90px;
+    background: #f3f4f6;
+    font-size: 35px;
+    color: #D1D5DC;
+}
+
+.contact-info h2 {
+    color: #5A6370;
+    font-size: 1rem;
+}
+
+.contact-info p {
+    color: #818790;
+}
+
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .logo-text h1 {
+                font-size: 24px;
+            }
+            .logo-text p {
+                font-size: 12px;
+            }
+            .btn-add-contact {
+             padding: 12px 18px;
+             
+                font-size: 16px;
+            }
+            .addProduct{
+                width: 50%;
+            }
+            .bton{
+                display: flex;
+                flex-flow: nowrap row;
+            }
+        }
+
+        /* ************create********************** */
+        .icon-user{
+background-color: #2f7fff;
+width:100px;
+height: 100px;
+
+        }
+        .icon-user i{font-size: 2rem;
+            color: #ffff;
+
+        }
+        .icon-camera{
+            background-color:#e5e7eb ;
+            width: 130px;
+            height: 35px;
+        }
+        .icon-camera i{color: #6a7282;
+
+        }
+        .icon-camera p{
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .design-input{
+            background-color: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+         .design-input::placeholder{
+            font-size: .875rem;
+            font-weight: 400;
+         }
+     .create label{
+            font-size: 14px;
+            font-weight: 500;
+            margin-top: 15px;
+
+         }
+
+         .addProduct{
+            border-radius: 10px;
+            width: 100%;
+                        
+         }
+
+         .btn-save{
+    background: linear-gradient(to right,#7C26FE,#5338F7);
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+
+
+/* **********************display************************************************ */
+
+.profile-card {
+      background-color: #ffffff;
+      border-radius: 15px;
+      padding: 20px  ;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      height: 100%;
+      width: 100%;
+    }
+    .avatar-photo {
+      width: 50px;
+      height:50px;
+      background-color: #9c27b0;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .avatar-badge-fav{
+position: absolute;
+      top: -5px;
+      right: -5px;
+      background-color: #ff9800;
+      color: white;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8px;
+    }
+    .avatar-badge {
+      position: absolute;
+      bottom: -5px;
+      right: -5px;
+      background-color: #e91e63;
+      color: white;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8px;
+    }
+    
+    .action-icon {
+      font-size: 20px;
+      margin: 0 8px;
+      cursor: pointer;
+      color: #6c757d;
+    }
+    .action-icon:hover {
+      color: #495057;
+    }
+    .name-style{
+        font-size: 25px;
+        font-weight: 700;
+    }
+    .icon-colorphone{
+        background-color: #E0F2FE;
+        color: #0284C7;
+        font-size: 18px;
+        padding: 8px 10px;
+        border-radius: 8px;
+
+    }   
+    .icon-colorlocation{
+        background-color: #DBEAFE;
+        color: #009966;
+        font-size: 20px;
+        padding: 8px 10px;
+        border-radius: 8px;
+
+    }
+    .icon-color-envolop{
+ background-color: #EDE9FE;
+        color: #7F22FE;
+        font-size: 20px;
+        padding: 8px 10px;
+        border-radius: 8px;
+
+    }
+    .friends{
+        background-color: #DBFCE7;
+        color: #009966;
+        padding: 10px 10px;
+        border-radius: 8px;
+        font-size: 16px;
+
+    }
+    .Emergency{
+        background-color: #FFF1F2;
+        color: #EC003F;
+        padding: 10px 10px;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+.phone-style{
+background-color: #d9fceb;
+color: #009966;
+padding: 10px 12px;
+border-radius: 8px; 
+font-size: 14px;
+cursor: pointer;
+transition: all 0.2s ease;
+text-decoration: none;
+}
+.phone-style:hover{
+    background-color: #b2f5d4;
+}
+.envelope-style{
+background-color: #EDE9FE;
+color: #7F22FE;
+padding: 10px 12px;
+border-radius: 8px; 
+font-size: 14px;
+cursor: pointer;
+transition: all 0.2s ease;
+text-decoration: none;
+}
+.envelope-style:hover{
+    background-color: #d8b4fe;
+
+}
+
+.star-style.favorite{
+  background-color: #FEF3C6;
+color: #FFB900;
+    border-color: #ffb900;
+   
+}
+.heart-style,
+.star-style{
+background-color: transparent;
+color: #777;
+padding: 12px 20px;
+border-radius: 8px; 
+font-size: 14px;
+
+}
+.heart-style.Emergency:hover{
+background-color:#f8d6da ;
+}
+.star-style.favorite:hover{
+background-color:#fceeb5 ;
+}
+.heart-style.emergency{
+  background-color: #FFF1F2;
+color: #EC003F;
+padding: 12px 18px;
+border-radius: 8px; 
+font-size: 14px;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+.heart-style.Emergency:hover{
+background-color:#f8d6da ;
+}
+.pencile-style{
+background-color: #FAFBFC;
+color: #6A7282;
+padding: 12px 20px;
+border-radius: 8px; 
+font-size: 14px;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+.pencile-style:hover{
+background-color:#c4c4c4 ;
+color: #4F39F6;
+}
+.trash-style{
+background-color:#FAFBFC;
+color: #6A7282;
+padding: 12px 20px;
+border-radius: 8px; 
+font-size: 14px;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+.trash-style:hover{
+background-color:#c4c4c4 ;
+color: #EC003F;
+}
